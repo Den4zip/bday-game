@@ -1,0 +1,6 @@
+.git
+.playwright-mcp
+audio-source
+tests
+node_modules
+*.zip
